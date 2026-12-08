@@ -2,4 +2,4 @@
 @tailwind components;
 @tailwind utilities;
 
-body { @apply bg-nude-50 text-nude-800 antialiased; }
+body { @apply bg-white text-ink antialiased; }
