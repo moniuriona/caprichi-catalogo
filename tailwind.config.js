@@ -3,7 +3,14 @@ export default {
   theme: {
     extend: {
       colors: {
-        nude: { 50: '#fbf7f5', 100: '#f5ece8', 200: '#ead9d2', 400: '#c9a79a', 600: '#9b6f62', 800: '#5c3f37' },
+        mint: {
+          50: '#E6F7F1',
+          100: '#D1F2E6',
+          500: '#10B981',
+          600: '#0E9F6E',
+          700: '#047857',
+        },
+        ink: '#1F2937',
       },
       fontFamily: { serif: ['Georgia', 'serif'] },
     },
