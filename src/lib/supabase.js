@@ -5,7 +5,7 @@ export const supabase = createClient(
   import.meta.env.VITE_SUPABASE_ANON_KEY
 )
 
-const BUCKET = import.meta.env.VITE_STORAGE_BUCKET || 'products'
+const BUCKET = import.meta.env.VITE_STORAGE_BUCKET || 'product-photos'
 
 // Devuelve URL pública de la imagen o null (fallback limpio en la UI).
 export function imageUrl(path) {
